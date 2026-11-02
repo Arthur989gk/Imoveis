@@ -1,0 +1,12 @@
+CREATE DATABASE VELMORAIMOVEIS;
+USE VELMORAIMOVEIS;
+
+CREATE TABLE usuarios (
+    id_usu INT AUTO_INCREMENT PRIMARY KEY,
+    nome_usu VARCHAR(100) NOT NULL,
+    email_usu VARCHAR(150) NOT NULL UNIQUE,
+    senha_usu VARCHAR(255) NOT NULL,
+    telefone_usu VARCHAR(20) NOT NULL,
+    data_nascusu DATE NOT NULL,
+    perfil_usu VARCHAR(255) NOT NULL
+);
